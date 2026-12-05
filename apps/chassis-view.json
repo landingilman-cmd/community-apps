@@ -1,0 +1,13 @@
+{
+  "repository": "landingilman-cmd/nbt-manager-decks",
+  "commit": "75dd5a3308a6844a07559c589a96d56dfdc5d058",
+  "version": "0.1.0",
+  "sdk": "89c062b4fea98e76d3aefef6b1cf338e5a767cff",
+  "build": "python3 runtime/build.py --app ChassisView",
+  "payload": "build/ChassisView",
+  "package-args": "release/chassis-view.args",
+  "name": "Chassis View",
+  "summary": "Shows live steering angle and lateral g when supplied by iDrive. Replay a Laguna Seca corner to see left-front and left-rear suspension travel.",
+  "license": "MIT (app and artwork), ODC-By-1.0 (replay data)",
+  "category": "tool"
+}
